@@ -2,32 +2,20 @@
 \usepackage[utf8]{inputenc}
 \usepackage[T2A]{fontenc}
 \usepackage[russian]{babel}
-\usepackage{amsmath,amssymb,graphicx,booktabs,tabularx,geometry,xcolor,enumitem,float}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx,booktabs,tabularx,array,pdfpages}
+\usepackage{geometry}
+\geometry{left=2.5cm,right=1.5cm,top=2cm,bottom=2cm}
+\usepackage{enumitem,caption,placeins,float}
 \usepackage[unicode,hidelinks]{hyperref}
-\geometry{left=25mm,right=18mm,top=22mm,bottom=22mm}
-\definecolor{accent}{HTML}{175E82}
 \hypersetup{pdftitle={ЛР 3. Стохастическое моделирование газа},pdfauthor={Д. М. Брюшков; М. А. Шихин}}
 \graphicspath{{../results/}}
-\setlength{\parskip}{5pt}
+\captionsetup{justification=centering}
 \begin{document}
-\begin{titlepage}
-\centering
-{\small МГТУ им. Н. Э. Баумана\\Факультет «Специальное машиностроение»\\Кафедра СМ-6\par}
-\vspace{30mm}
-{\color{accent}\Large КОМПЬЮТЕРНОЕ МОДЕЛИРОВАНИЕ\par}
-\vspace{8mm}
-{\Huge\bfseries Лабораторная\\работа № 3\par}
-\vspace{10mm}
-{\Large Стохастическое моделирование физических систем. Методы Монте-Карло в динамике частиц\par}
-\vspace{8mm}
-{\large Релаксация, смешивание и обмен энергией в двумерном газе\par}
-\vfill
-\begin{flushright}
-Выполнили:\\Д. М. Брюшков, СМ6-92\\М. А. Шихин, СМ6-93\\[5mm]
-Преподаватель: В. А. Федулов
-\end{flushright}
-\vfill Москва, 2026
-\end{titlepage}
+\hypersetup{pageanchor=false}
+\includepdf[pages=1,fitpaper=true]{title.pdf}
+\setcounter{page}{1}
+\hypersetup{pageanchor=true}
 \tableofcontents
 \newpage
 \section{Цель и постановка задачи}

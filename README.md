@@ -104,7 +104,8 @@ pdflatex -interaction=nonstopmode -halt-on-error report.tex
 ├── requirements.txt        # версии расчётного окружения
 ├── docs/
 │   ├── report.pdf          # готовая РПЗ
-│   └── report.tex          # исходный текст РПЗ
+│   ├── report.tex          # исходный текст РПЗ
+│   └── title.pdf           # титульный лист по образцу ДЗ
 └── results/                # CSV, NPZ, PNG, GIF, JSON
 ```
 
