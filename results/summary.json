@@ -1,0 +1,32 @@
+{
+  "relaxation": {
+    "temperature_energy": 1.5,
+    "final_hot_origin": 1.531583811942866,
+    "final_cold_origin": 1.4684161880571336,
+    "tail_mean_hot_origin": 1.4839507997861643,
+    "tail_mean_cold_origin": 1.5160492002138353,
+    "energy_relative_error": 3.3306690738754696e-16,
+    "cdf_distance": 0.015521299394646138,
+    "collisions": 165492
+  },
+  "mixing": {
+    "temperature_energy": 1.7608152185331758,
+    "final_hot_origin": 1.734532760922833,
+    "final_cold_origin": 1.7870976761435173,
+    "tail_mean_hot_origin": 1.7661606213479557,
+    "tail_mean_cold_origin": 1.7554698157183946,
+    "energy_relative_error": 4.440892098500626e-16,
+    "cdf_distance": 0.020859967158910142,
+    "collisions": 165915
+  },
+  "control": {
+    "temperature_energy": 1.7608152185331758,
+    "final_hot_origin": 3.0130428646457057,
+    "final_cold_origin": 0.5085875724206461,
+    "tail_mean_hot_origin": 3.0130428646457053,
+    "tail_mean_cold_origin": 0.5085875724206463,
+    "energy_relative_error": 0.0,
+    "cdf_distance": 0.1479628216780543,
+    "collisions": 0
+  }
+}
